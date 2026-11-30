@@ -1,0 +1,69 @@
+{
+  "origin": "https://carrepairsnearme.pages.dev",
+  "siteName": "Car Repair Shops Near Me",
+  "slug": "car-repair-estimate-and-workshop-checklist",
+  "categoryLabel": "car repair shop",
+  "kicker": "Car repair and workshop selection",
+  "title": "Choosing a Car Repair Shop: Diagnosis, Estimate, Parts and Collection Checklist",
+  "description": "Compare nearby car repair workshops with practical checks for diagnostics, labour and parts estimates, authorisation, warranty and vehicle collection.",
+  "intro": "A workshop listing helps you find a nearby garage, but the repair decision should be based on a clear diagnosis and written estimate. Describe the symptoms, agree the work before it begins and keep the service records for future maintenance.",
+  "guideCardTitle": "Car repair guide: diagnosis, estimate and workshop checks",
+  "guideCardDescription": "Prepare for a garage visit and protect yourself from unclear estimates or unapproved repairs.",
+  "sections": [
+    {
+      "heading": "Describe the fault and ask for a diagnosis",
+      "body": "Note when the issue occurs, dashboard warnings, unusual sounds, smells, leaks and recent service history. A symptom may have several causes, so ask the workshop to explain its diagnostic findings before replacing parts. If the problem affects brakes, steering, tyres, overheating or fuel safety, do not continue driving if the vehicle may be unsafe.",
+      "points": [
+        "Share the symptom and conditions in which it appears.",
+        "Ask for a diagnostic check before major parts replacement.",
+        "Request a written estimate for labour, parts and taxes.",
+        "Approve additional work only after the shop contacts you."
+      ]
+    },
+    {
+      "heading": "Confirm parts, labour and repair warranty",
+      "body": "Ask whether proposed parts are genuine, original-equipment equivalent, aftermarket or refurbished. Confirm the brand and part number where relevant, whether old parts can be returned and whether repairs affect any existing manufacturer warranty. Get the warranty period and exclusions in writing.",
+      "points": [
+        "Check part identity and compatibility with your vehicle.",
+        "Confirm whether consumables and labour are included.",
+        "Ask about warranty, exclusions and repeat-visit terms.",
+        "Keep the invoice and service notes."
+      ]
+    },
+    {
+      "heading": "Inspect the car and paperwork on collection",
+      "body": "Review the completed work with the technician and check whether the original complaint has been addressed. Verify the invoice against the authorised estimate and note any recommended follow-up. Test the repaired function safely and report any new warning or leak promptly through the workshop's documented process.",
+      "points": [
+        "Check the vehicle condition and items handed over.",
+        "Test the repaired feature safely before leaving.",
+        "Confirm replaced parts and labour on the invoice.",
+        "Keep the next service recommendation and repair warranty."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I approve a car repair without a written estimate?",
+      "a": "Ask for the diagnosis, work scope, part type, labour, taxes and warranty before approving work. Require the workshop to contact you before adding repairs."
+    },
+    {
+      "q": "Can a garage use aftermarket parts?",
+      "a": "Parts may be genuine, aftermarket or refurbished. Ask the workshop to identify the part and confirm compatibility, warranty and any effect on the vehicle's existing cover."
+    },
+    {
+      "q": "What should I do if the same problem returns?",
+      "a": "Keep the invoice and warranty details, document the symptom and contact the workshop promptly. Ask how its repair warranty handles repeat faults."
+    },
+    {
+      "q": "When should I stop driving and arrange assistance?",
+      "a": "Stop in a safe place if braking, steering, tyre, overheating, fuel leakage or another safety-critical fault is suspected. Seek qualified assistance rather than continuing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Road Transport and Highways",
+      "url": "https://morth.nic.in/",
+      "note": "Official road transport information and regulations."
+    }
+  ]
+}
