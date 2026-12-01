@@ -65,5 +65,66 @@
       "url": "https://morth.nic.in/",
       "note": "Official road transport information and regulations."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "car-repair-estimates-parts-and-workmanship-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "car repair shop",
+      "title": "Before Approving a Car Repair: Estimates, Parts and Workmanship Checklist",
+      "description": "A practical checklist for comparing car workshops, understanding repair estimates, authorising parts and keeping service records.",
+      "intro": "A nearby workshop listing helps you find a repair option, but it does not establish the quality of work, warranty or current availability. Describe the issue clearly, request a written estimate and agree on the work before authorising repairs.",
+      "sections": [
+        {
+          "heading": "Describe the fault and compare the diagnosis",
+          "body": "Note when the issue occurs, warning lights, unusual sounds and any recent repairs. Ask the workshop to explain its diagnosis and whether further inspection is needed. A second opinion may be useful for a costly or safety-critical repair, especially when the proposed work is not clearly connected to the symptoms.",
+          "points": [
+            "Record symptoms and warning indicators before the visit.",
+            "Ask which checks support the proposed diagnosis.",
+            "Request a second opinion for major or unclear work."
+          ]
+        },
+        {
+          "heading": "Get a written estimate and approve changes",
+          "body": "Ask for a breakdown of labour, parts, taxes and any inspection charges. Confirm whether parts are original, manufacturer-approved or aftermarket, and ask about warranty terms. If extra work is discovered, request a revised estimate and approve it before the workshop proceeds.",
+          "points": [
+            "Ask for an itemised estimate and expected completion time.",
+            "Clarify the parts type, warranty and return of replaced components.",
+            "Approve additional work and revised costs before it begins."
+          ]
+        },
+        {
+          "heading": "Inspect the work and keep records",
+          "body": "When collecting the vehicle, review the invoice and ask what was repaired, tested or left unresolved. Check that warning lights or agreed symptoms have been addressed, and arrange a safe follow-up if the issue remains. Keep invoices, warranty details and service records for future maintenance or resale.",
+          "points": [
+            "Match the final invoice to the authorised work.",
+            "Ask for an explanation of parts replaced and checks completed.",
+            "Store the invoice and warranty terms with vehicle records."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I approve a car repair without a written estimate?",
+          "a": "For non-emergency work, request an itemised estimate and written approval terms before repairs begin."
+        },
+        {
+          "q": "Can a workshop change the repair cost after inspection?",
+          "a": "Additional faults may be found, but ask for a revised estimate and approve the new work before it is carried out."
+        },
+        {
+          "q": "What records should I keep after a repair?",
+          "a": "Keep the invoice, parts and labour details, warranty terms and any diagnostic or inspection report supplied by the workshop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Road Transport and Highways",
+          "url": "https://morth.nic.in/",
+          "note": "Official road transport information and regulations."
+        }
+      ]
+    }
   ]
 }
